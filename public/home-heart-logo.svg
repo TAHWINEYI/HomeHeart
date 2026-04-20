@@ -1,0 +1,23 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="leftLoop" x1="24" y1="18" x2="73" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B24DFF"/>
+      <stop offset="0.55" stop-color="#7E46F2"/>
+      <stop offset="1" stop-color="#FF4CA3"/>
+    </linearGradient>
+    <linearGradient id="rightLoop" x1="58" y1="18" x2="108" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6A57"/>
+      <stop offset="0.52" stop-color="#FF8E50"/>
+      <stop offset="1" stop-color="#FFD45D"/>
+    </linearGradient>
+    <filter id="shadow" x="10" y="12" width="108" height="104" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#120F1C" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="#181522"/>
+  <g filter="url(#shadow)">
+    <path d="M33.7 31.1C43.2 21.6 58.5 21.6 68 31.1L74.8 37.8L57.8 54.7L51 48C45.7 42.7 37.1 42.7 31.8 48C26.5 53.3 26.5 61.9 31.8 67.2L63.8 99.2L50.2 112.8L18.2 80.8C8.7 71.3 8.7 56 18.2 46.5L33.7 31.1Z" fill="url(#leftLoop)"/>
+    <path d="M94.3 31.1C84.8 21.6 69.5 21.6 60 31.1L53.2 37.8L70.2 54.7L77 48C82.3 42.7 90.9 42.7 96.2 48C101.5 53.3 101.5 61.9 96.2 67.2L64.2 99.2L77.8 112.8L109.8 80.8C119.3 71.3 119.3 56 109.8 46.5L94.3 31.1Z" fill="url(#rightLoop)"/>
+    <path d="M39.5 34.8C46.2 28.1 57 28.1 63.7 34.8L74.8 45.9L63.8 56.9L52.7 45.9C49.8 43 45.1 43 42.2 45.9C39.3 48.8 39.3 53.5 42.2 56.4L63.8 78L85.3 56.4C88.2 53.5 88.2 48.8 85.3 45.9C82.4 43 77.7 43 74.8 45.9L63.8 34.8C70.5 28.1 81.3 28.1 88 34.8C94.8 41.6 94.8 52.5 88 59.2L63.8 83.4L39.5 59.2C32.8 52.5 32.8 41.6 39.5 34.8Z" fill="#1D1526"/>
+  </g>
+</svg>

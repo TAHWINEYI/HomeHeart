@@ -1,0 +1,31 @@
+<svg width="920" height="760" viewBox="0 0 920 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="120" y1="40" x2="760" y2="680" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7E61FF"/>
+      <stop offset="0.45" stop-color="#5D8BFF"/>
+      <stop offset="1" stop-color="#9CE6FF"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="260" y1="120" x2="680" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD3EC" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF5FB" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="760" rx="40" fill="url(#sky)"/>
+  <circle cx="645" cy="154" r="72" fill="#FFF2B8" fill-opacity="0.95"/>
+  <ellipse cx="468" cy="246" rx="250" ry="150" fill="url(#glow)"/>
+  <path d="M228 661C295 537 391 474 483 471C575 468 674 533 735 661H228Z" fill="#2A174A" fill-opacity="0.92"/>
+  <path d="M357 395C357 347.503 395.503 309 443 309V309C490.497 309 529 347.503 529 395V525H357V395Z" fill="#231239"/>
+  <path d="M487 371C487 330.131 520.131 297 561 297V297C601.869 297 635 330.131 635 371V525H487V371Z" fill="#30164F"/>
+  <circle cx="446" cy="260" r="70" fill="#1B0E2D"/>
+  <circle cx="560" cy="246" r="61" fill="#25113E"/>
+  <path d="M398 309C415 280 449 263 478 268C463 302 437 322 398 309Z" fill="#1B0E2D"/>
+  <path d="M518 278C536 250 567 239 591 247C579 276 554 293 518 278Z" fill="#25113E"/>
+  <path d="M394 338C422 354 466 353 498 333L560 411L507 458L394 338Z" fill="#FF90B8"/>
+  <path d="M531 332C561 348 594 346 620 333V467H531V332Z" fill="#7C5BFF"/>
+  <path d="M495 399C520 383 537 378 556 382C527 418 492 440 436 438C451 424 470 415 495 399Z" fill="#FBE4F0"/>
+  <path d="M488 446C519 427 543 423 567 430C539 467 499 490 436 487C451 471 467 459 488 446Z" fill="#EACDFF"/>
+  <path d="M392 334C423 354 463 354 497 333" stroke="#FFD9EA" stroke-width="8" stroke-linecap="round"/>
+  <path d="M528 332C555 349 592 348 618 334" stroke="#C8BAFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M452 522C489 493 514 466 543 432" stroke="#FFE0EF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M421 164C436.221 137.302 470.237 127.958 497.049 143.134L500 144.804L502.951 143.134C529.763 127.958 563.779 137.302 579 164V164C594.221 190.698 584.878 224.551 558.094 239.7L500 272L441.906 239.7C415.122 224.551 405.779 190.698 421 164V164Z" fill="#FFF8FF" fill-opacity="0.88"/>
+</svg>
